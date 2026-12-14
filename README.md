@@ -6,7 +6,7 @@
 
 **Dein Leben. Alles an einem Ort.**
 
-![Version](https://img.shields.io/badge/Version-0.3.0-5275B8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.3.1-5275B8?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
@@ -40,7 +40,7 @@ LifeManager vereint Verträge, Produkte, Garantien und persönliche Aufgaben in 
 > [!IMPORTANT]
 > Diese Version ist eine Testversion. Produkte und Aufgaben sind weiterhin Beispieldaten. Vertrags-Synchronisation und Zugriffsrechte müssen praktisch getestet werden. Passwortwiederherstellung und Dokumentenupload folgen später. Einstellungen aus der lokalen Vorschauversion werden nicht übernommen.
 
-## 💳 Neu in Version 0.3.0
+## 💳 Neu in Version 0.3.1
 
 - Verträge anlegen, bearbeiten, duplizieren, löschen und archivieren
 - Status, Zahlungsintervalle, Vertragsdetails, Suche und Filter
@@ -82,8 +82,9 @@ Benutzerkonten werden manuell freigeschaltet. Serverseitige RLS-Regeln sollen de
 | :--- | :--- | :--- |
 | 0.1.0 | Grundgerüst | ✅ iPhone-Test bestanden (22/22) |
 | 0.2.0 | Cloud-Anbindung | ✅ 23 Tests bestanden, 7 offen |
-| **0.3.0** | **Vertragsverwaltung** | 🧪 Testversion |
-| 0.3.1–0.3.4 | Kosten, Logos, Fristen, Dokumente | Geplant |
+| 0.3.0 | Vertragsverwaltung | 17/18 Tests bestanden |
+| **0.3.1** | **Kosten & Vertragskomfort** | 🧪 Testversion |
+| 0.3.2–0.3.4 | Kosten, Logos, Fristen, Dokumente | Geplant |
 | 0.4.0 | Garantie- & Produktmanager | Geplant |
 | 0.5.0 | Aufgaben & Erinnerungen | Geplant |
 | 0.6.0 | Push-Benachrichtigungen | Geplant |
@@ -100,3 +101,13 @@ Benutzerkonten werden manuell freigeschaltet. Serverseitige RLS-Regeln sollen de
 Gemeinsam entwickelt mit ChatGPT.
 
 </div>
+
+## 💶 Neu in 0.3.1
+
+- Datierter Preisverlauf inklusive zukünftiger Preise und Balkenvergleich.
+- Zeitlich begrenzte Rabatte, feste Beträge oder Prozent.
+- Eigener Kostenanteil, individuelle Intervalle und Kategorieübersicht.
+- Einklappbare Vertragsmaske mit fester Aktionsleiste.
+- Bestehende Vertragsdaten bleiben im bisherigen JSON-Feld; kein neues SQL nötig.
+
+Kosten sind Hochrechnungen, keine Zahlungsbilanz. Die vorhandene SQL-Datei ist nur für Erstinstallationen der Vertragsverwaltung erforderlich.
