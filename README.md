@@ -6,7 +6,7 @@
 
 **Dein Leben. Alles an einem Ort.**
 
-![Version](https://img.shields.io/badge/Version-0.3.6-5275B8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.3.7-5275B8?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
@@ -88,7 +88,8 @@ Benutzerkonten werden manuell freigeschaltet. Serverseitige RLS-Regeln sollen de
 | 0.3.3 | Fristen | 5/5 bestanden |
 | 0.3.4 | Dokumente | 5/5 bestanden |
 | 0.3.5 | Vereinfachte Vertragsanlage | 2 bestanden, 1 Fehler, 2 offen |
-| **0.3.6** | **Dropdown-Fix** | Testversion |
+| 0.3.6 | Dropdown-Fix | Testversion |
+| **0.3.7** | **Automatische Dropdown-Bereinigung** | Testversion |
 | 0.4.0 | Garantie- & Produktmanager | Geplant |
 | 0.5.0 | Aufgaben & Erinnerungen | Geplant |
 | 0.6.0 | Push-Benachrichtigungen | Geplant |
@@ -143,3 +144,7 @@ Lernende Eingabefelder, automatische Preishistorie, zwei Statuswerte und Verlän
 ## 0.3.6 – Dropdown-Fix
 
 Eigene Auswahllisten mit sichtbarem Pfeil für Kategorie, Zahlungsmethode und Bankkonto statt nativer datalist. Freitext und bestehende Vorschlagsquellen bleiben erhalten. Keine SQL-Migration.
+
+## 0.3.7 – Automatische Dropdown-Bereinigung
+
+Zahlungsmethoden und Bankkonten werden ausschließlich aus aktuell gespeicherten, nicht gelöschten Verträgen abgeleitet (einschließlich beendeter Verträge). Nicht mehr verwendete Werte verschwinden beim nächsten Öffnen der Eingabemaske. Identische, getrimmte Werte erscheinen nur einmal. Alte Vorschlagslisten werden nicht mehr gelesen oder erweitert; bestehende Daten bleiben erhalten. Kategorien einschließlich bewusst angelegter Kategorien bleiben unverändert. Keine SQL-Migration.
