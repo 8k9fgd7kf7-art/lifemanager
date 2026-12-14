@@ -6,7 +6,7 @@
 
 **Dein Leben. Alles an einem Ort.**
 
-![Version](https://img.shields.io/badge/Version-0.3.7-5275B8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.3.8-5275B8?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
@@ -148,3 +148,7 @@ Eigene Auswahllisten mit sichtbarem Pfeil für Kategorie, Zahlungsmethode und Ba
 ## 0.3.7 – Automatische Dropdown-Bereinigung
 
 Zahlungsmethoden und Bankkonten werden ausschließlich aus aktuell gespeicherten, nicht gelöschten Verträgen abgeleitet (einschließlich beendeter Verträge). Nicht mehr verwendete Werte verschwinden beim nächsten Öffnen der Eingabemaske. Identische, getrimmte Werte erscheinen nur einmal. Alte Vorschlagslisten werden nicht mehr gelesen oder erweitert; bestehende Daten bleiben erhalten. Kategorien einschließlich bewusst angelegter Kategorien bleiben unverändert. Keine SQL-Migration.
+
+## 0.3.8 – Vertrags-Massenimport
+
+Unter Abos → Importieren einen semikolongetrennten Text mit Kopfzeile einfügen. Vorschau bearbeiten, Einträge auswählen und importieren. Fehlende Preise und mögliche Duplikate werden standardmäßig abgewählt; beim Speichern erneut geprüft. Kategorien, Farben und Symbole sind Vorschläge. Lokale Sammelspeicherung mit bestehender Cloud-Synchronisation. Keine SQL-Änderung.
