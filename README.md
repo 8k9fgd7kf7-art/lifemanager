@@ -6,7 +6,7 @@
 
 **Dein Leben. Alles an einem Ort.**
 
-![Version](https://img.shields.io/badge/Version-0.3.3-5275B8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.3.4-5275B8?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
@@ -84,8 +84,8 @@ Benutzerkonten werden manuell freigeschaltet. Serverseitige RLS-Regeln sollen de
 | 0.2.0 | Cloud-Anbindung | ✅ 23 Tests bestanden, 7 offen |
 | 0.3.0 | Vertragsverwaltung | 17/18 Tests bestanden |
 | 0.3.1 | Kosten & Vertragskomfort | 33 gemeldet, 2 offen |
-| **0.3.3** | **Preisentwicklung, Kategorien & Vorlagen** | 🧪 Testversion |
-| 0.3.3–0.3.4 | Fristen, Dokumente | Geplant |
+| **0.3.4** | **Preisentwicklung, Kategorien & Vorlagen** | 🧪 Testversion |
+| 0.3.4–0.3.4 | Fristen, Dokumente | Geplant |
 | 0.4.0 | Garantie- & Produktmanager | Geplant |
 | 0.5.0 | Aufgaben & Erinnerungen | Geplant |
 | 0.6.0 | Push-Benachrichtigungen | Geplant |
@@ -113,7 +113,7 @@ Gemeinsam entwickelt mit ChatGPT.
 
 Kosten sind Hochrechnungen, keine Zahlungsbilanz. Die vorhandene SQL-Datei ist nur für Erstinstallationen der Vertragsverwaltung erforderlich.
 
-## 🎨 Neu in 0.3.3
+## 🎨 Neu in 0.3.4
 
 - Stufendiagramm mit aktuellem Grundpreis und optionalem Gültigkeitsdatum.
 - Vertragsfarben, Symbole, Kategorien und Vorlagen ohne Anbieterlogos.
@@ -121,10 +121,14 @@ Kosten sind Hochrechnungen, keine Zahlungsbilanz. Die vorhandene SQL-Datei ist n
 - Kein neues SQL: Vertragsdaten und Einstellungen verwenden bestehende JSON-Felder.
 - Unbekannte historische Gültigkeitsdaten werden nicht erfunden.
 
-## Neu in 0.3.3
+## Neu in 0.3.4
 
 - Automatische Zahlungstermine, strukturierte Laufzeiten, Kündigungsfristen, Kalenderfilter und Listenansicht.
 - Prognose für 3, 6 und 12 Monate ab heute, eigener Kostenanteil.
 - Vertragsdetails und konfigurierbare interne Hinweise; keine Push-Nachrichten.
 - Bestehende Freitexte bleiben erhalten. Keine SQL-Migration. Vertragsende bezeichnet den ersten Tag ohne Vertrag. Probezeit wird bis einschließlich Enddatum als kostenlos angenommen. Pausierte Verträge werden nicht prognostiziert.
 - Fristen sind rechnerische Hinweise, keine rechtliche Prüfung.
+
+## Dokumentenverwaltung (0.3.4)
+
+Vor dem Update einmal `documents.sql` im Supabase SQL Editor ausführen. Der bestehende private Bucket `lifemanager-files` und seine Eigentümer-Policies bleiben bestehen. Dokumente über die Vertragsdetailansicht hochladen, ansehen, umbenennen, kategorisieren, herunterladen oder löschen. Originalname und Dateiinhalte bleiben unverändert. Maximal 20 MB pro Datei; PDF, JPEG, PNG, WebP, HEIC und HEIF. Vorschau abhängig vom Browser. Online-Verbindung erforderlich. Anhänge werden beim Archivieren oder Löschen eines Vertrags nicht automatisch entfernt. Kein CSV-/PDF-Export oder Kündigungsgenerator.
