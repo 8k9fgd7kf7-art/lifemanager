@@ -1,0 +1,90 @@
+<div align="center">
+
+<img src="icon-192.png" width="110" alt="LifeManager App-Icon">
+
+# LifeManager
+
+**Dein Leben. Alles an einem Ort.**
+
+![Version](https://img.shields.io/badge/Version-0.2.0-5275B8?style=flat-square)
+![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
+![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
+
+[**LifeManager öffnen →**](https://8k9fgd7kf7-art.github.io/lifemanager/)
+
+</div>
+
+---
+
+## ✨ Eine App für deinen Alltag
+
+LifeManager vereint Verträge, Produkte, Garantien und persönliche Aufgaben in einer installierbaren Progressive Web App für iPhone, iPad und PC.
+
+| Modul | Geplanter Funktionsumfang |
+| :--- | :--- |
+| 💳 **Abos & Verträge** | Kosten, Abbuchungen, Kündigungsfristen und Vertragsunterlagen |
+| 🛡️ **Produkte & Garantien** | Kaufbelege, Gewährleistung, Garantien und Wartungen |
+| 📅 **Aufgaben & Erinnerungen** | Aufgabenlisten, Routinen, Wiederholungen und Kalender |
+
+## ☁️ Neu in Version 0.2.0
+
+- Private Anmeldung mit E-Mail und Passwort, ohne öffentliche Registrierung
+- Gespeicherte Anmeldung und Abmeldefunktion
+- Cloud-Synchronisation von Designeinstellungen und Beispielaufgaben
+- Lokale Speicherung und Offline-Nutzung nach Anmeldung
+- Synchronisationsstatus und manuelle Synchronisation
+- Auswahl bei Konflikten zwischen lokalen und Cloud-Daten
+- Benutzerbezogene lokale Speicherung
+
+> [!IMPORTANT]
+> Diese Version ist eine Testversion. Verträge und Produkte sind weiterhin Beispieldaten. Cloud-Anmeldung, Synchronisation und Zugriffsrechte müssen praktisch getestet werden. Passwortwiederherstellung und Dokumentenupload folgen später. Einstellungen aus der lokalen Vorschauversion werden nicht übernommen.
+
+## 🎨 Personalisierung
+
+Hell- und Dunkelmodus, individuelle App-Farbe, Kartenform, persönliche Begrüßung und anpassbare Dashboard-Karten.
+
+## 📲 Installation
+
+**iPhone / iPad:** [LifeManager](https://8k9fgd7kf7-art.github.io/lifemanager/) in Safari öffnen → Teilen → Zum Home-Bildschirm → Hinzufügen.
+
+**PC:** LifeManager im Browser öffnen. Bei unterstützten Browsern kann die PWA zusätzlich über das Browser-Menü installiert werden.
+
+**Update:** Neue App-Dateien im bestehenden GitHub-Repository ersetzen und veröffentlichen. Die App-Adresse bleibt unverändert.
+
+## 🔐 Datenschutz & Technik
+
+| Komponente | Aufgabe |
+| :--- | :--- |
+| GitHub Pages | Hosting der PWA |
+| Supabase Auth | Private Benutzeranmeldung |
+| Supabase PostgreSQL | Synchronisation der Einstellungen |
+| Local Storage | Lokale Einstellungen und Sitzung |
+| Service Worker | Offline-App-Grundgerüst |
+| Supabase Storage | Vorbereiteter privater Dokumentenspeicher |
+
+Benutzerkonten werden manuell freigeschaltet. Serverseitige RLS-Regeln sollen den Zugriff auf eigene Daten beschränken. Keine privaten Dokumente oder geheimen Schlüssel im öffentlichen Repository ablegen.
+
+## 🚀 Entwicklungsroadmap
+
+| Version | Meilenstein | Status |
+| :--- | :--- | :--- |
+| 0.1.0 | Grundgerüst | ✅ iPhone-Test bestanden (22/22) |
+| **0.2.0** | **Cloud-Anbindung** | 🧪 Testversion |
+| 0.3.0 | Abo- & Vertragsmanager | Geplant |
+| 0.4.0 | Garantie- & Produktmanager | Geplant |
+| 0.5.0 | Aufgaben & Erinnerungen | Geplant |
+| 0.6.0 | Push-Benachrichtigungen | Geplant |
+| 0.7.0 | Komfortfunktionen & Backups | Geplant |
+| 0.9.0 | Gesamttest | Geplant |
+| 1.0.0 | Erste vollständige Version | Geplant |
+
+---
+
+<div align="center">
+
+**LifeManager · Ein persönliches App-Projekt**
+
+Gemeinsam entwickelt mit ChatGPT.
+
+</div>
