@@ -6,7 +6,7 @@
 
 **Dein Leben. Alles an einem Ort.**
 
-![Version](https://img.shields.io/badge/Version-0.2.0-5275B8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.3.0-5275B8?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
@@ -27,7 +27,7 @@ LifeManager vereint Verträge, Produkte, Garantien und persönliche Aufgaben in 
 | 🛡️ **Produkte & Garantien** | Kaufbelege, Gewährleistung, Garantien und Wartungen |
 | 📅 **Aufgaben & Erinnerungen** | Aufgabenlisten, Routinen, Wiederholungen und Kalender |
 
-## ☁️ Neu in Version 0.2.0
+## ☁️ Cloud-Grundlage (0.2.0)
 
 - Private Anmeldung mit E-Mail und Passwort, ohne öffentliche Registrierung
 - Gespeicherte Anmeldung und Abmeldefunktion
@@ -38,7 +38,18 @@ LifeManager vereint Verträge, Produkte, Garantien und persönliche Aufgaben in 
 - Benutzerbezogene lokale Speicherung
 
 > [!IMPORTANT]
-> Diese Version ist eine Testversion. Verträge und Produkte sind weiterhin Beispieldaten. Cloud-Anmeldung, Synchronisation und Zugriffsrechte müssen praktisch getestet werden. Passwortwiederherstellung und Dokumentenupload folgen später. Einstellungen aus der lokalen Vorschauversion werden nicht übernommen.
+> Diese Version ist eine Testversion. Produkte und Aufgaben sind weiterhin Beispieldaten. Vertrags-Synchronisation und Zugriffsrechte müssen praktisch getestet werden. Passwortwiederherstellung und Dokumentenupload folgen später. Einstellungen aus der lokalen Vorschauversion werden nicht übernommen.
+
+## 💳 Neu in Version 0.3.0
+
+- Verträge anlegen, bearbeiten, duplizieren, löschen und archivieren
+- Status, Zahlungsintervalle, Vertragsdetails, Suche und Filter
+- Eigene Vertragsdaten mit lokaler Speicherung und Cloud-Synchronisation
+- Reguläre Fixkosten und eingetragene nächste Abbuchungen statt Beispieldaten
+
+**Vor dem Update:** `contracts.sql` im SQL Editor des LifeManager-Projekts ausführen. Die Datei enthält keine geheimen Schlüssel. Danach App-Dateien veröffentlichen.
+
+Noch offen: automatische Folgetermine, Statuswechsel, Rabatte, Preisverlauf, Dokumente, Erinnerungen und erweiterte Kategorien. Offline- und Konflikttests stehen aus.
 
 ## 🎨 Personalisierung
 
@@ -70,8 +81,9 @@ Benutzerkonten werden manuell freigeschaltet. Serverseitige RLS-Regeln sollen de
 | Version | Meilenstein | Status |
 | :--- | :--- | :--- |
 | 0.1.0 | Grundgerüst | ✅ iPhone-Test bestanden (22/22) |
-| **0.2.0** | **Cloud-Anbindung** | 🧪 Testversion |
-| 0.3.0 | Abo- & Vertragsmanager | Geplant |
+| 0.2.0 | Cloud-Anbindung | ✅ 23 Tests bestanden, 7 offen |
+| **0.3.0** | **Vertragsverwaltung** | 🧪 Testversion |
+| 0.3.1–0.3.4 | Kosten, Logos, Fristen, Dokumente | Geplant |
 | 0.4.0 | Garantie- & Produktmanager | Geplant |
 | 0.5.0 | Aufgaben & Erinnerungen | Geplant |
 | 0.6.0 | Push-Benachrichtigungen | Geplant |
