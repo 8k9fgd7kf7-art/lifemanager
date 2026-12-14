@@ -1,0 +1,2 @@
+LifeManager 0.1.0 – Grundgerüst
+Alle Dateien (außer README) in das Hauptverzeichnis eines neuen GitHub-Repositories hochladen. Settings > Pages > Deploy from a branch > main / (root) > Save. Die veröffentlichte HTTPS-Adresse in Safari öffnen, Teilen > Zum Home-Bildschirm. Nach dem ersten erfolgreichen Online-Aufruf kann die App offline starten. index.html kann auch direkt am PC geöffnet werden; dann ohne Service Worker. Nur Beispieldaten, keine Cloud, keine echten Erinnerungen. Einstellungen und Beispiel-Aufgaben werden lokal gespeichert.
