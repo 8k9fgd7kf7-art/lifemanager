@@ -6,7 +6,7 @@
 
 **Dein Leben. Alles an einem Ort.**
 
-![Version](https://img.shields.io/badge/Version-0.4.0.1-5275B8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.4.0.2-5275B8?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
@@ -169,3 +169,7 @@ Unter Abos → Importieren einen semikolongetrennten Text mit Kopfzeile einfüge
 - Deutsches Kaufdatum und Zahlungsdatum in der Übersicht.
 - products.sql enthält die fehlende Revisionsfunktion. Bei bereits erfolgreicher Einrichtung keine neue SQL-Abfrage nötig.
 - Dokumente und Anlagenanzahl benötigen online Zugriff; Anzahl bleibt im laufenden App-Prozess zwischengespeichert. Ausstehende Uploads sind nicht dauerhaft offline gespeichert.
+
+## Version 0.4.0.2 – Web-Push-Praxistest
+
+Geräteregistrierung, Testversand sofort oder nach 2/10 Minuten, Versandprotokoll und Dokumententrennlinien. Einrichtung siehe PUSH-SETUP.md. Keine echten Erinnerungen aktiv.
