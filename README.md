@@ -6,7 +6,7 @@
 
 **Dein Leben. Alles an einem Ort.**
 
-![Version](https://img.shields.io/badge/Version-0.3.8-5275B8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.4.0-5275B8?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
@@ -152,3 +152,12 @@ Zahlungsmethoden und Bankkonten werden ausschließlich aus aktuell gespeicherten
 ## 0.3.8 – Vertrags-Massenimport
 
 Unter Abos → Importieren einen semikolongetrennten Text mit Kopfzeile einfügen. Vorschau bearbeiten, Einträge auswählen und importieren. Fehlende Preise und mögliche Duplikate werden standardmäßig abgewählt; beim Speichern erneut geprüft. Kategorien, Farben und Symbole sind Vorschläge. Lokale Sammelspeicherung mit bestehender Cloud-Synchronisation. Keine SQL-Änderung.
+
+
+## Version 0.4.0 – Produktverwaltung
+
+- Produktverwaltung mit Kaufdaten, Status, Suche, Filtern, Sortierung und lernenden Auswahlfeldern.
+- Komprimierte Produktfotos im privaten Produktdatensatz; lokale Speicherung und Cloud-Synchronisation.
+- Dokumente über den bestehenden privaten Speicher (online).
+- Vor dem Update `products.sql` im Supabase SQL Editor ausführen.
+- Garantiefristen und Wartung folgen in späteren Versionen.

@@ -1,12 +1,12 @@
 (()=>{
-const bucket='lifemanager-files', max=20*1024*1024, types=['application/pdf','image/jpeg','image/png','image/webp','image/heic','image/heif'], categories=['Vertrag','Rechnung','Kündigung','Sonstiges'];
+const bucket='lifemanager-files', max=20*1024*1024, types=['application/pdf','image/jpeg','image/png','image/webp','image/heic','image/heif'], contractCategories=['Vertrag','Rechnung','Kündigung','Sonstiges'];
 const urls=new Set();let generation=0;
 const objectPath=r=>'/storage/v1/object/'+bucket+'/'+r.user_id+'/'+r.id;
 const meta='/rest/v1/lm_documents';
 function revoke(){for(const u of urls)URL.revokeObjectURL(u);urls.clear();}
 window.lmDocumentsStop=()=>{generation++;revoke();document.getElementById('lm-doc-preview')?.remove()};
 window.lmDocumentsMount=(host,module,entity)=>{
- const g=generation;let busy=false;const alive=()=>host.isConnected&&g===generation;
+ const categories=module==='products'?['Kaufbeleg','Rechnung','Garantie','Sonstiges']:contractCategories;const g=generation;let busy=false;const alive=()=>host.isConnected&&g===generation;
  host.innerHTML='<h3>Dokumente</h3><p class="muted">PDF oder Bild · max. 20 MB pro Datei</p><form class="lm-doc-form"><label>Dateien hinzufügen</label><input type="file" multiple accept=".pdf,.jpg,.jpeg,.png,.webp,.heic,.heif"><label>Kategorie</label><select>'+categories.map(c=>`<option>${c}</option>`).join('')+'</select><p><button class="primary">Hochladen</button></p></form><p class="muted" role="status"></p><div class="lm-doc-list"></div><button class="plain lm-doc-refresh">Aktualisieren</button>';
  const form=host.querySelector('form'), status=host.querySelector('[role=status]'), list=host.querySelector('.lm-doc-list');
  const api=(path,opts)=>window.lmDocumentRequest(path,opts,g===generation); const json=(method,data)=>({method,headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
