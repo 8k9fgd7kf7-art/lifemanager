@@ -1,4 +1,7 @@
 begin;
+create or replace function public.lm_update_revision() returns trigger language plpgsql set search_path = '' as $$
+begin new.updated_at := now(); new.revision := old.revision + 1; return new; end;
+$$;
 create table if not exists public.lm_products (
  user_id uuid not null references auth.users(id) on delete cascade,
  id uuid not null, data jsonb not null check (jsonb_typeof(data)='object'),
