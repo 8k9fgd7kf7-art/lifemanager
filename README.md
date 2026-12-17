@@ -6,7 +6,7 @@
 
 **Dein Leben. Alles an einem Ort.**
 
-![Version](https://img.shields.io/badge/Version-0.5.0-5275B8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.5.1-5275B8?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
@@ -203,3 +203,13 @@ Geräteregistrierung, Testversand sofort oder nach 2/10 Minuten, Versandprotokol
 - Beispielaufgaben durch echte Aufgaben ersetzt; bestehende Vertrags- und Produktdaten unverändert.
 - Vor dem Update `tasks.sql` im LifeManager-Projekt `pskikgwlcmvhadfpnebr` ausführen. Keine Änderungen an Push oder Cron erforderlich.
 - Wiederholungen, Push-Erinnerungen, Dokumente und Kalenderintegration folgen in späteren Versionen.
+
+
+## Version 0.5.1 – Wiederkehrende Aufgaben und Routinen
+
+- Feste und erledigungsbasierte Wiederholungen, Tage, Wochen, Monate, relative Monatstermine und Jahre.
+- Einzeltermin verschieben, überspringen, Serie pausieren und bearbeiten.
+- Erledigungsverlauf und Rücksetzen der Checkliste beim nächsten Termin.
+- Verpasste feste Termine werden bis zum nächsten zukünftigen Termin zusammengefasst.
+- Speicherung in vorhandenen Aufgaben-Datensätzen; keine neue SQL-Migration.
+- Push-Erinnerungen folgen in 0.5.2.
