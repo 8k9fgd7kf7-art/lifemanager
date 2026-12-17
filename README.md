@@ -6,7 +6,7 @@
 
 **Dein Leben. Alles an einem Ort.**
 
-![Version](https://img.shields.io/badge/Version-0.4.2-5275B8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.5.0-5275B8?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
@@ -194,3 +194,12 @@ Geräteregistrierung, Testversand sofort oder nach 2/10 Minuten, Versandprotokol
 - Einheitliche Auswahl auch in der Vertragsimport-Vorschau; Vorlagen übernehmen die Farbe des Quellvertrags.
 - Lokale Speicherung und bestehende Einstellungssynchronisierung; keine SQL- oder Edge-Function-Änderung.
 - Automatische Statusfarben bleiben unverändert.
+
+
+## Version 0.5.0 – Aufgabenmanager
+
+- Aufgaben und Listen mit Farben, Symbolen, Prioritäten, Start- und Fälligkeitsdatum, Uhrzeit und Checklisten.
+- Suche, Filter, Sortierung, Erledigen und Wiederöffnen, lokale Speicherung und Cloud-Synchronisierung.
+- Beispielaufgaben durch echte Aufgaben ersetzt; bestehende Vertrags- und Produktdaten unverändert.
+- Vor dem Update `tasks.sql` im LifeManager-Projekt `pskikgwlcmvhadfpnebr` ausführen. Keine Änderungen an Push oder Cron erforderlich.
+- Wiederholungen, Push-Erinnerungen, Dokumente und Kalenderintegration folgen in späteren Versionen.
