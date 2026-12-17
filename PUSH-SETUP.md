@@ -1,4 +1,8 @@
 # Push-Einrichtung
+
+**Nur LifeManager:** https://supabase.com/dashboard/project/pskikgwlcmvhadfpnebr – niemals im Spardosen-Projekt ausführen.
+
+Bei bereits funktionierendem Push: keine Schlüssel neu erzeugen, Cron nicht erneut anlegen. Für 0.4.1 nur die Edge Function mit dem aktualisierten index.ts erneut deployen. JWT-Gateway-Prüfung bleibt aus; eigene Authentifizierung bleibt aktiv. Die bereits erteilten service_role-Rechte bleiben bestehen.
 1. push.sql im SQL Editor ausführen.
 2. VAPID-Schlüssel lokal erzeugen: `npx web-push generate-vapid-keys --json`. Zusätzlich einen zufälligen Cron-Schlüssel erzeugen (z.B. `openssl rand -hex 32`). Niemals private Schlüssel in GitHub ablegen.
 3. In Edge Functions Secrets VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, VAPID_SUBJECT (mailto: eigene E-Mail), LM_CRON_SECRET hinterlegen.

@@ -1,3 +1,4 @@
+-- NUR LifeManager: https://supabase.com/dashboard/project/pskikgwlcmvhadfpnebr
 begin;
 create or replace function public.lm_update_revision() returns trigger language plpgsql set search_path = '' as $$
 begin new.updated_at := now(); new.revision := old.revision + 1; return new; end;

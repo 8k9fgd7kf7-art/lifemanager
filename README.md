@@ -6,7 +6,7 @@
 
 **Dein Leben. Alles an einem Ort.**
 
-![Version](https://img.shields.io/badge/Version-0.4.0.2-5275B8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.4.1-5275B8?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
@@ -173,3 +173,14 @@ Unter Abos → Importieren einen semikolongetrennten Text mit Kopfzeile einfüge
 ## Version 0.4.0.2 – Web-Push-Praxistest
 
 Geräteregistrierung, Testversand sofort oder nach 2/10 Minuten, Versandprotokoll und Dokumententrennlinien. Einrichtung siehe PUSH-SETUP.md. Keine echten Erinnerungen aktiv.
+
+
+## Version 0.4.1 – Garantie & Gewährleistung
+
+- Änderbare, ungeprüfte 24-Monats-Vorgabe ab Kaufdatum, auch für vorhandene Produkte; ohne Kaufdatum kein berechneter Ablauf.
+- Mehrere freiwillige Garantien mit Beginn, Dauer oder festem Ende, Garantiegeber, Bedingungen und Link.
+- Restlaufzeit, farbige Statusanzeige, Fortschrittsbalken und Filter; keine Erinnerungen, Kalender- oder Dashboard-Einträge.
+- Garantienachweise über vorhandene Produktdokumente (Kategorie Garantie), online. Garantiedaten werden im bestehenden Produkt-JSON synchronisiert und sind lokal verfügbar. Keine neue Tabelle.
+- Push-Schalter mit lokalem und serverseitigem Registrierungsstatus; serverseitige Diagnose ohne Schlüssel oder Subscription-Daten.
+- SQL-Rechte für service_role ergänzt; SQL-Dateien eindeutig dem [LifeManager-Projekt](https://supabase.com/dashboard/project/pskikgwlcmvhadfpnebr) zugeordnet.
+- Bestehende Installation: App-Dateien aktualisieren, Edge Function lm-push erneut deployen. Keine neuen VAPID-Schlüssel, kein neuer Cron-Job, keine Datenmigration nötig.

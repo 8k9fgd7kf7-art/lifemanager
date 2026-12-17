@@ -1,3 +1,4 @@
+-- NUR LifeManager: https://supabase.com/dashboard/project/pskikgwlcmvhadfpnebr
 begin;
 create table if not exists public.lm_push_devices (
  user_id uuid not null references auth.users(id) on delete cascade,
@@ -14,6 +15,7 @@ alter table public.lm_push_devices enable row level security;
 alter table public.lm_push_jobs enable row level security;
 revoke all on public.lm_push_devices,public.lm_push_jobs from anon,authenticated;
 grant select on public.lm_push_jobs to authenticated;
+grant select,insert,update,delete on public.lm_push_devices,public.lm_push_jobs to service_role;
 drop policy if exists lm_push_read on public.lm_push_jobs;
 create policy lm_push_read on public.lm_push_jobs for select to authenticated using (auth.uid()=user_id);
 create index if not exists lm_push_due on public.lm_push_jobs(status,due_at);

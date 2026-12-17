@@ -1,3 +1,4 @@
+-- NUR LifeManager: https://supabase.com/dashboard/project/pskikgwlcmvhadfpnebr
 -- Erst pg_cron und pg_net aktivieren und Vault-Geheimnis lm_cron_secret anlegen.
 select cron.schedule('lm-push-minute','* * * * *', $job$
  select net.http_post(

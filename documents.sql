@@ -1,3 +1,4 @@
+-- NUR LifeManager: https://supabase.com/dashboard/project/pskikgwlcmvhadfpnebr
 begin;
 create table if not exists public.lm_documents (
  user_id uuid not null references auth.users(id) on delete cascade,
