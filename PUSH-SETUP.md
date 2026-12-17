@@ -10,3 +10,7 @@ Bei bereits funktionierendem Push: keine Schlüssel neu erzeugen, Cron nicht ern
 5. Cron und pg_net aktivieren. In Vault den Cron-Schlüssel als lm_cron_secret speichern. SQL aus cron.sql ausführen.
 6. App aktualisieren und auf dem iPhone vom Home-Bildschirm starten. Einstellungen → Pushbenachrichtigungen → Aktivieren.
 Versandstatus ist keine Empfangsbestätigung. Bei Logout wird das lokale Gerät deaktiviert; bei fehlender Verbindung kann Logout mit aktiver Subscription blockiert werden. Tests sind auf 20 pro Stunde begrenzt (nicht atomar). Bei einem abgebrochenen Worker kann ein Auftrag im Status sending bleiben; keine automatische Wiederholung. Keine echten Erinnerungen.
+
+
+### Update 0.5.2
+Im LifeManager-Projekt `pskikgwlcmvhadfpnebr` zuerst `reminders.sql` ausführen, anschließend `supabase/functions/lm-push/index.ts` neu deployen. Bestehende Secrets, JWT-Einstellung und Cron unverändert lassen.
