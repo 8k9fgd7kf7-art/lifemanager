@@ -6,7 +6,7 @@
 
 **Dein Leben. Alles an einem Ort.**
 
-![Version](https://img.shields.io/badge/Version-0.4.1-5275B8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.4.2-5275B8?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
@@ -184,3 +184,13 @@ Geräteregistrierung, Testversand sofort oder nach 2/10 Minuten, Versandprotokol
 - Push-Schalter mit lokalem und serverseitigem Registrierungsstatus; serverseitige Diagnose ohne Schlüssel oder Subscription-Daten.
 - SQL-Rechte für service_role ergänzt; SQL-Dateien eindeutig dem [LifeManager-Projekt](https://supabase.com/dashboard/project/pskikgwlcmvhadfpnebr) zugeordnet.
 - Bestehende Installation: App-Dateien aktualisieren, Edge Function lm-push erneut deployen. Keine neuen VAPID-Schlüssel, kein neuer Cron-Job, keine Datenmigration nötig.
+
+
+## Version 0.4.2 – Einheitliche Farbauswahl
+
+- Zentrale Farbauswahl mit 18 benannten Standardfarben und visueller eigener Farbwahl.
+- Persönliche Palette mit Anlegen, Bearbeiten und Löschen; vorhandene Zuweisungen bleiben unverändert.
+- Übernahme vorhandener Farben aus Einstellungen, Verträgen, Kategorien, Vorlagen und Produkten.
+- Einheitliche Auswahl auch in der Vertragsimport-Vorschau; Vorlagen übernehmen die Farbe des Quellvertrags.
+- Lokale Speicherung und bestehende Einstellungssynchronisierung; keine SQL- oder Edge-Function-Änderung.
+- Automatische Statusfarben bleiben unverändert.
