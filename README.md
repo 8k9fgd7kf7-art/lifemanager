@@ -6,7 +6,7 @@
 
 **Dein Leben. Alles an einem Ort.**
 
-![Version](https://img.shields.io/badge/Version-0.5.1-5275B8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.5.1.1-5275B8?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
@@ -213,3 +213,11 @@ Geräteregistrierung, Testversand sofort oder nach 2/10 Minuten, Versandprotokol
 - Verpasste feste Termine werden bis zum nächsten zukünftigen Termin zusammengefasst.
 - Speicherung in vorhandenen Aufgaben-Datensätzen; keine neue SQL-Migration.
 - Push-Erinnerungen folgen in 0.5.2.
+
+
+## Version 0.5.1.1 – Erledigungsverlauf und Bedienung
+
+- Erledigte Routinen in der Ansicht Erledigt; letzter Durchgang rückgängig machbar.
+- Neue Durchgänge speichern den vorherigen Termin und Checklistenstatus. Alte Einträge nutzen vorhandene Verlaufsdaten; frühere Uhrzeit kann fehlen.
+- Dynamische Wiederholungsbeschreibung und kontextabhängige Felder.
+- Keine SQL-Migration.
