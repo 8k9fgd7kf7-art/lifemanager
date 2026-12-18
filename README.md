@@ -6,7 +6,7 @@
 
 **Dein Leben. Alles an einem Ort.**
 
-![Version](https://img.shields.io/badge/Version-0.5.2-5275B8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.5.2.1-5275B8?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
@@ -228,3 +228,11 @@ Geräteregistrierung, Testversand sofort oder nach 2/10 Minuten, Versandprotokol
 - Aufgabenbezogene Push-Erinnerungen und Schlummern, Kalender mit festen Folgeterminen, korrigierte Trennlinien.
 - Installation: `reminders.sql` ausschließlich im LifeManager-Projekt ausführen, `lm-push` neu deployen, GitHub-Dateien aktualisieren. Bestehende Secrets und Cron behalten.
 - Zeitzone Europe/Berlin, ohne Uhrzeit 09:00. Push nur für synchronisierte aktuelle Durchgänge; fünf Minuten Nachholfenster, kein automatischer erneuter Versand nach Fehler. Keine Garantie-Erinnerungen.
+
+
+## 0.5.2.1 – Bedienung & Design
+
+- Gemeinsames Design für native aufklappbare Bereiche mit Akzent, Symbol und Pfeil.
+- Integrierte Aufgaben-Checklisten mit Fortschritt und erhaltenem Aufklappzustand.
+- Fälligkeit separat verschieben und nächsten geplanten Erinnerungszeitpunkt anzeigen.
+- Keine SQL- oder Edge-Function-Änderungen.
