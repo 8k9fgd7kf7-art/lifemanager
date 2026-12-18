@@ -6,7 +6,7 @@
 
 **Dein Leben. Alles an einem Ort.**
 
-![Version](https://img.shields.io/badge/Version-0.5.2.1-5275B8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.5.2.2-5275B8?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
@@ -236,3 +236,13 @@ Geräteregistrierung, Testversand sofort oder nach 2/10 Minuten, Versandprotokol
 - Integrierte Aufgaben-Checklisten mit Fortschritt und erhaltenem Aufklappzustand.
 - Fälligkeit separat verschieben und nächsten geplanten Erinnerungszeitpunkt anzeigen.
 - Keine SQL- oder Edge-Function-Änderungen.
+
+
+## 0.5.2.2 – Optimierung & Aufräumen
+
+- Kategorien ohne fest eingeblendete Standardwerte; Löschschutz für verwendete Kategorien und Sammellöschung.
+- Vertragsvorlagen entfernt, bestehende Verträge unverändert.
+- Erweiterte Suche für Produkte und Aufgaben mit Filteranzeige und Reset.
+- Push-Test an ausgewähltes registriertes Gerät unabhängig vom lokalen Push-Empfang.
+- Gemeinsame Abstände (4/8/12/16/24 px).
+- Installation: GitHub-Dateien aktualisieren und im LifeManager-Projekt die Edge Function `lm-push` aus `supabase/functions/lm-push/index.ts` erneut deployen. Keine neue SQL-Migration, keine neuen Secrets.
