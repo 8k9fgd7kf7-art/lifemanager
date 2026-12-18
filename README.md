@@ -6,7 +6,7 @@
 
 **Dein Leben. Alles an einem Ort.**
 
-![Version](https://img.shields.io/badge/Version-0.5.2.3-5275B8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.5.2.4-5275B8?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
@@ -253,3 +253,12 @@ Geräteregistrierung, Testversand sofort oder nach 2/10 Minuten, Versandprotokol
 - Push-Geräteabfrage und Fehleranzeige getrennt vom lokalen Empfang; leere Rahmen ausgeblendet.
 - Edge Function beantwortet CORS vor Datenbankinitialisierung; Gateway-Konfiguration dokumentiert. Bestehende Registrierungen und Aufgabenversand bleiben erhalten.
 - Deployment: siehe PUSH-SETUP.md. Keine neue SQL-Migration.
+
+
+## 0.5.2.4 – Fensterkomfort & Symbolbibliothek
+
+- Gemeinsame Symbolbibliothek und visuelle Auswahl; alte Vertragssymbole werden moderner dargestellt, gespeicherte Werte bleiben erhalten.
+- Zentrale Dialoggestaltung mit Schließen, Außenklick, Escape, Änderungsabfrage und fixierten Aktionsbereichen.
+- Programmeigene Bestätigungen, Hinweise und Eingabeabfragen verwenden eigene Dialoge; Importerfolg als Kurzmeldung.
+- Integrierte Filter bei Produkten und Aufgaben.
+- Keine SQL- oder Edge-Function-Änderungen.
