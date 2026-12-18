@@ -14,3 +14,9 @@ Versandstatus ist keine Empfangsbestätigung. Bei Logout wird das lokale Gerät 
 
 ### Update 0.5.2
 Im LifeManager-Projekt `pskikgwlcmvhadfpnebr` zuerst `reminders.sql` ausführen, anschließend `supabase/functions/lm-push/index.ts` neu deployen. Bestehende Secrets, JWT-Einstellung und Cron unverändert lassen.
+
+### Update 0.5.2.3 – bestehendes LifeManager-Projekt
+1. Edge Function lm-push im Projekt pskikgwlcmvhadfpnebr mit index.ts aus diesem Paket erneut deployen.
+2. In den Function-Einstellungen Verify JWT / Verify JWT with legacy secret deaktivieren und speichern. Die Funktion prüft weiterhin Benutzer-JWTs und Cron-Secret selbst. CLI alternativ: supabase functions deploy lm-push --project-ref pskikgwlcmvhadfpnebr --no-verify-jwt.
+3. GitHub-Dateien aktualisieren, App neu öffnen. Keine Registrierung löschen, keine Secrets ändern, kein neues SQL oder Cron nötig.
+4. Falls Geräteabfrage weiter scheitert: Browser-Netzwerkansicht für OPTIONS und POST an lm-push sowie Supabase Invocations/Logs prüfen. OPTIONS erwartet HTTP 200, POST list HTTP 200 mit Gerätearray. Keine Authorization-Header oder Secrets teilen.
