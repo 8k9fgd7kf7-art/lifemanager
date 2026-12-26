@@ -6,7 +6,7 @@
 
 **Dein Leben. Alles an einem Ort.**
 
-![Version](https://img.shields.io/badge/Version-0.5.3-5275B8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-0.5.3.1-5275B8?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-installierbar-172C42?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud-Supabase-3ECF8E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Testversion-orange?style=flat-square)
@@ -269,3 +269,12 @@ Geräteregistrierung, Testversand sofort oder nach 2/10 Minuten, Versandprotokol
 - Versandprotokoll zeigt Testversand und erfasste Aufgabenversuche; keine Empfangsbestätigung.
 - Vor Nutzung des Protokolls `push-log-053.sql` im LifeManager-Projekt ausführen. Edge Function unverändert.
 - Import: Name;Liste;Fälligkeit;Uhrzeit;Wiederholung;Priorität;Beschreibung;Checkliste (|);Erinnerungen (Minuten mit |).
+
+
+## 0.5.3.1 – Bedienkomfort & Vereinfachung
+
+- Vertragszeilen vollständig anklickbar; Preise und Dokumentenzähler mit reservierten Achsen.
+- Produktfotos und individuelle Gestaltung ausgeblendet; bestehende Werte bleiben gespeichert. Produktkategorien zentral über Kategorien gestalten; neue Kategorien zunächst neutral.
+- Aufgaben und Routinen übernehmen die Gestaltung ihrer Liste, auch beim Import.
+- Kaufbeleg und Rechnung werden gemeinsam angezeigt; alte Dokumentmetadaten bleiben bis zur Bearbeitung erhalten. Neue Kategorie Bedienungsanleitung.
+- Keine SQL- oder Edge-Function-Änderung. Offline-Cache aktualisiert.
